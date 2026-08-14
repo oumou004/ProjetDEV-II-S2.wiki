@@ -194,3 +194,17 @@ Le projet sera considéré comme terminé et conforme si les critères suivants 
 - Le code est structuré, documenté et respecte les exigences du cours.
 - La documentation et le rapport sont complets.
 
+## 9. Ressources et responsabilités
+### Répartition des responsabilités
+
+Le projet est réalisé individuellement.
+
+Le développeur est responsable de :
+
+- l'analyse des besoins ;
+- la conception de la base de données ;
+- le développement des classes métier ;
+- le développement des deux interfaces utilisateur ;
+- la réalisation des tests unitaires ;
+- la rédaction de la documentation et du rapport.
+
