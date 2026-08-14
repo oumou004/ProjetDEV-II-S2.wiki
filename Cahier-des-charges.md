@@ -155,3 +155,66 @@ Les formats utilisés sont :
 - Images (.png, .jpg) pour illustrer certaines questions si nécessaire.
 
 L'application fonctionne entièrement en local et ne nécessite aucune connexion Internet ni intégration avec un service externe.
+
+## 3. Périmètre et limites
+
+Le projet Feu Vert consiste à développer une application de bureau permettant à un utilisateur de créer, organiser et réviser des cartes de mémorisation dans le cadre de la préparation du permis théorique.
+
+L'application permettra notamment de :
+
+- créer, modifier et supprimer des cartes de révision ;
+- organiser les cartes par thèmes ;
+- ajouter des images aux cartes ;
+- classer les cartes selon leur niveau de maîtrise (Fragile, En cours, Acquise) ;
+- lancer des séances de révision par thème ou selon les cartes à revoir en priorité ;
+- suivre sa progression au fil des révisions ;
+- fonctionner entièrement sans connexion Internet.
+- Limites du projet
+
+Le projet ne prévoit pas :
+
+- de version mobile ou web ;
+- de création de comptes utilisateurs ;
+- de synchronisation des données entre plusieurs appareils ;
+- de partage des cartes avec d'autres utilisateurs ;
+- de mode multijoueur ;
+- de préparation d'autres examens que le permis théorique (dans cette première version).
+
+### Utilisateur concerné
+
+L'application est destinée à une seule personne souhaitant préparer le permis théorique de manière autonome sur son ordinateur.
+
+---
+
+## 4. Fonctionnalités attendues
+
+### Fonctionnalités principales (obligatoires)
+
+Fonctionnalité | Utilisateur | Résultat attendu
+-- | -- | --
+Créer une carte | Utilisateur | Ajouter une nouvelle question avec sa réponse.
+Modifier une carte | Utilisateur | Corriger ou compléter une carte existante.
+Supprimer une carte | Utilisateur | Retirer une carte devenue inutile.
+Ajouter une image | Utilisateur | Associer une image à une carte pour faciliter la mémorisation.
+Organiser les cartes par thème | Utilisateur | Retrouver facilement un sujet de révision.
+Rechercher une carte | Utilisateur | Accéder rapidement à une carte précise.
+Choisir un thème de révision | Utilisateur | Réviser uniquement un sujet particulier.
+Modifier le niveau de maîtrise | Utilisateur | Classer une carte comme Fragile, En cours ou Acquise.
+Réviser les cartes | Utilisateur | Répondre aux questions et consulter les réponses.
+Prioriser les cartes fragiles | Utilisateur | Voir revenir plus souvent les cartes les moins maîtrisées.
+Consulter sa progression | Utilisateur | Visualiser l'évolution de son apprentissage.
+Sauvegarder les données | Utilisateur | Conserver automatiquement les cartes et la progression.
+
+### Fonctionnalités secondaires (optionnelles)
+
+Fonctionnalité | Utilisateur | Résultat attendu
+-- | -- | --
+Ajouter des notes personnelles | Utilisateur | Compléter une carte avec des astuces de mémorisation.
+Ajouter des favoris | Utilisateur | Retrouver rapidement certaines cartes importantes.
+Mélanger l'ordre des questions | Utilisateur | Éviter de mémoriser toujours la même séquence.
+Statistiques détaillées | Utilisateur | Identifier les thèmes les plus difficiles.
+Récompenses ou badges | Utilisateur | Encourager la motivation au fil des révisions.
+Historique des révisions | Utilisateur | Consulter les séances précédentes.
+Importer ou exporter les cartes | Utilisateur | Sauvegarder ou transférer ses cartes.
+Choisir un thème de couleur | Utilisateur | Personnaliser l'apparence de l'application.
+
