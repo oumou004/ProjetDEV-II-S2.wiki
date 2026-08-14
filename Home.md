@@ -3,12 +3,12 @@ Pour chacun des points, expliquer ce que vous avez réalisé et compléter de ma
 
 Infos
 Membres du groupe
-Étudiant 1 — Jeremie Nsenda
+Étudiant 1 — Jeremie Nsenda  
 Étudiant 2 — Oumou Fofana
 
 Sujet du groupe Décrire brièvement le sujet du projet
 
-Validations individuelles [Validation Jeremie Nsenda]()
+Validations individuelles [Validation Jeremie Nsenda]()  
 Validations individuelles [Validation Oumou Fofana]()
 
 Projet
