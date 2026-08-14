@@ -133,3 +133,25 @@ Base de données : SQLite.
 - Les principales fonctionnalités seront couvertes par des tests unitaires.
 ### Contraintes académiques :
 Respect des exigences du cours Dev2 : POO, encapsulation, héritage, exceptions, décorateurs, fonctions lambda, conteneurs et tests unitaires.
+
+## 6. Données, stockage et intégration
+
+L'application utilise une base de données SQLite pour stocker toutes les informations nécessaires à son fonctionnement.
+
+Les principales données enregistrées sont :
+
+- les utilisateurs ;
+- les sujets du permis théorique ;
+- les questions ;
+- les réponses possibles ;
+- le statut de chaque question (Fragile, En cours, Acquise) ;
+- les résultats des parties.
+
+Les données sont stockées dans une base relationnelle SQLite (database.db).
+
+Les formats utilisés sont :
+
+- SQLite (.db) pour les données persistantes ;
+- Images (.png, .jpg) pour illustrer certaines questions si nécessaire.
+
+L'application fonctionne entièrement en local et ne nécessite aucune connexion Internet ni intégration avec un service externe.
