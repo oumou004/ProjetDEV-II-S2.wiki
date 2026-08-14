@@ -16,7 +16,7 @@ Projet
 1.1 Cahier des Charges
 Exprime un besoin client de manière claire et précise.
 
-[Lien vers le cahier des charges]()
+[Lien vers le cahier des charges](https://github.com/oumou004/ProjetDEV-II-S2/wiki/Cahier-des-charges)
 
 Fournir le texte de la conversation réalisée avec le chatbot ! Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation. → [Échange avec le bot](https://chatgpt.com/share/6a3bff3b-bf44-83eb-bf9b-4f2e39baa91a)
 
