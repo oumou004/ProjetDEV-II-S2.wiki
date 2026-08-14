@@ -156,65 +156,41 @@ Les formats utilisés sont :
 
 L'application fonctionne entièrement en local et ne nécessite aucune connexion Internet ni intégration avec un service externe.
 
-## 3. Périmètre et limites
+## 7. Livrables et échéances
+### Livrables
 
-Le projet Feu Vert consiste à développer une application de bureau permettant à un utilisateur de créer, organiser et réviser des cartes de mémorisation dans le cadre de la préparation du permis théorique.
+Les livrables du projet sont :
 
-L'application permettra notamment de :
+- Le code source Python.
+- La base de données SQLite.
+- Les tests unitaires.
+- La documentation technique.
+- Le manuel d'utilisation.
+- Le rapport de projet.
+- Une démonstration de l'application.
 
-- créer, modifier et supprimer des cartes de révision ;
-- organiser les cartes par thèmes ;
-- ajouter des images aux cartes ;
-- classer les cartes selon leur niveau de maîtrise (Fragile, En cours, Acquise) ;
-- lancer des séances de révision par thème ou selon les cartes à revoir en priorité ;
-- suivre sa progression au fil des révisions ;
-- fonctionner entièrement sans connexion Internet.
-- Limites du projet
+### Jalons
 
-Le projet ne prévoit pas :
+| Étape | Description |
+|--------|-------------|
+| Analyse | Définition des besoins et conception de la base de données. |
+| Conception | Création des classes et de l'architecture de l'application. |
+| Développement | Implémentation de l'interface Textual et des fonctionnalités du quiz. |
+| Tests | Vérification du bon fonctionnement et correction des erreurs. |
+| Documentation | Rédaction du rapport et du manuel utilisateur. |
+| Livraison | Présentation finale et remise du projet. |
 
-- de version mobile ou web ;
-- de création de comptes utilisateurs ;
-- de synchronisation des données entre plusieurs appareils ;
-- de partage des cartes avec d'autres utilisateurs ;
-- de mode multijoueur ;
-- de préparation d'autres examens que le permis théorique (dans cette première version).
+## 8. Critères de validation / acceptation
+Le projet sera considéré comme terminé et conforme si les critères suivants sont respectés :
 
-### Utilisateur concerné
-
-L'application est destinée à une seule personne souhaitant préparer le permis théorique de manière autonome sur son ordinateur.
-
----
-
-## 4. Fonctionnalités attendues
-
-### Fonctionnalités principales (obligatoires)
-
-Fonctionnalité | Utilisateur | Résultat attendu
--- | -- | --
-Créer une carte | Utilisateur | Ajouter une nouvelle question avec sa réponse.
-Modifier une carte | Utilisateur | Corriger ou compléter une carte existante.
-Supprimer une carte | Utilisateur | Retirer une carte devenue inutile.
-Ajouter une image | Utilisateur | Associer une image à une carte pour faciliter la mémorisation.
-Organiser les cartes par thème | Utilisateur | Retrouver facilement un sujet de révision.
-Rechercher une carte | Utilisateur | Accéder rapidement à une carte précise.
-Choisir un thème de révision | Utilisateur | Réviser uniquement un sujet particulier.
-Modifier le niveau de maîtrise | Utilisateur | Classer une carte comme Fragile, En cours ou Acquise.
-Réviser les cartes | Utilisateur | Répondre aux questions et consulter les réponses.
-Prioriser les cartes fragiles | Utilisateur | Voir revenir plus souvent les cartes les moins maîtrisées.
-Consulter sa progression | Utilisateur | Visualiser l'évolution de son apprentissage.
-Sauvegarder les données | Utilisateur | Conserver automatiquement les cartes et la progression.
-
-### Fonctionnalités secondaires (optionnelles)
-
-Fonctionnalité | Utilisateur | Résultat attendu
--- | -- | --
-Ajouter des notes personnelles | Utilisateur | Compléter une carte avec des astuces de mémorisation.
-Ajouter des favoris | Utilisateur | Retrouver rapidement certaines cartes importantes.
-Mélanger l'ordre des questions | Utilisateur | Éviter de mémoriser toujours la même séquence.
-Statistiques détaillées | Utilisateur | Identifier les thèmes les plus difficiles.
-Récompenses ou badges | Utilisateur | Encourager la motivation au fil des révisions.
-Historique des révisions | Utilisateur | Consulter les séances précédentes.
-Importer ou exporter les cartes | Utilisateur | Sauvegarder ou transférer ses cartes.
-Choisir un thème de couleur | Utilisateur | Personnaliser l'apparence de l'application.
+- L'application démarre sans erreur.
+- Les utilisateurs peuvent se connecter et créer un compte.
+- Les questionnaires sont générés correctement selon les sujets sélectionnés.
+- Les réponses sont enregistrées et corrigées avec exactitude.
+- Les statistiques et le statut des questions (Fragile, En cours, Acquise) sont mis à jour correctement.
+- Les deux interfaces (Textual et interface graphique) utilisent la même logique métier et la même base de données.
+- Les données sont correctement enregistrées dans la base SQLite.
+- Les tests unitaires des principales fonctionnalités sont validés.
+- Le code est structuré, documenté et respecte les exigences du cours.
+- La documentation et le rapport sont complets.
 
