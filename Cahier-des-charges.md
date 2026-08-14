@@ -103,3 +103,33 @@ Récompenses ou badges | Utilisateur | Encourager la motivation au fil des révi
 Historique des révisions | Utilisateur | Consulter les séances précédentes.
 Importer ou exporter les cartes | Utilisateur | Sauvegarder ou transférer ses cartes.
 Choisir un thème de couleur | Utilisateur | Personnaliser l'apparence de l'application.
+
+## 5. Contraintes techniques et autres
+Langage de programmation : Python 3.13 (compatible Python ≥ 3.10).
+Architecture : Programmation orientée objet (POO) avec une séparation entre les classes métier, l'accès aux données et les interfaces utilisateur.
+### Interfaces utilisateur :
+- une interface en mode terminal développée avec Textual ;
+- une interface graphique développée soit avec PySide6, soit avec Tkinter (le choix définitif sera effectué ultérieurement).
+Base de données : SQLite.
+### Bibliothèques principales :
+- sqlite3
+- textual
+- PySide6 ou tkinter
+- bcrypt
+- random
+- datetime
+- pathlib
+- unittest
+### Outils de développement :
+- PyCharm
+- Git/GitHub
+- SQLiteStudio
+### Contraintes de performance :
+- Les deux interfaces devront utiliser la même logique métier et la même base de données.
+- Les opérations courantes (connexion, chargement d'un quiz, affichage des résultats) devront être exécutées en moins d'une seconde sur un ordinateur standard.
+### Contraintes de maintenance :
+- Le code devra être modulaire afin que les deux interfaces partagent les mêmes classes métier.
+- Les modifications de la logique applicative ne devront pas nécessiter de réécrire les interfaces.
+- Les principales fonctionnalités seront couvertes par des tests unitaires.
+### Contraintes académiques :
+Respect des exigences du cours Dev2 : POO, encapsulation, héritage, exceptions, décorateurs, fonctions lambda, conteneurs et tests unitaires.
