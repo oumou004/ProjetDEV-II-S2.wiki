@@ -21,3 +21,23 @@ Le client apprécie également les supports illustrés. La présence d'images lu
 Enfin, les erreurs répétées peuvent être décourageantes. Le client souhaite donc pouvoir constater sa progression afin de rester motivé tout au long de son apprentissage.
 
 ---
+## 2. Objectifs du projet
+
+### Objectif principal
+
+Développer une application de bureau hors ligne, nommée Feu Vert, permettant au client de créer, organiser et réviser efficacement des cartes de mémorisation afin d'améliorer son apprentissage du permis de conduire théorique.
+
+### Objectifs secondaires
+
+Afin d'atteindre cet objectif principal, l'application devra permettre de :
+
+- créer, modifier et supprimer des cartes de révision ;
+- organiser les cartes par thèmes afin de retrouver facilement les sujets à travailler ;
+- ajouter des images aux cartes pour faciliter la mémorisation des panneaux et des situations de conduite ;
+- classer les cartes selon leur niveau de maîtrise (Fragile, En cours, Acquise) afin d'adapter leur fréquence de révision ;
+- proposer des séances de révision ciblées selon les thèmes ou les cartes les moins maîtrisées ;
+- permettre au client de suivre sa progression au fil du temps afin de maintenir sa motivation ;
+- offrir une interface simple, intuitive et agréable à utiliser, adaptée à une utilisation quotidienne ;
+- fonctionner entièrement sans connexion Internet.
+
+---
