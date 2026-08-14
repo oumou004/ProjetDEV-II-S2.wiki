@@ -197,7 +197,7 @@ Le projet sera considéré comme terminé et conforme si les critères suivants 
 ## 9. Ressources et responsabilités
 ### Répartition des responsabilités
 
-Le projet est réalisé individuellement.
+A faire
 
 Le développeur est responsable de :
 
@@ -208,3 +208,21 @@ Le développeur est responsable de :
 - la réalisation des tests unitaires ;
 - la rédaction de la documentation et du rapport.
 
+## 10. Annexes
+Les documents suivants sont fournis en annexe afin de compléter la compréhension du projet :
+
+- **Annexe A : Diagramme de classes UML**
+  - Présente les différentes classes de l'application, leurs attributs, leurs méthodes ainsi que les relations entre elles.
+
+- **Annexe B : Schéma de la base de données**
+  - Représente les tables de la base SQLite, leurs attributs, les clés primaires, les clés étrangères et les relations entre les tables.
+
+- **Annexe C : Captures d'écran de l'application**
+  - Interface en mode terminal (Textual).
+  - Interface graphique (PySide6 ou Tkinter, selon le choix final).
+
+- **Annexe D : Structure du projet**
+  - Organisation des dossiers et des principaux fichiers du projet.
+
+- **Annexe E : Jeux de données de test**
+  - Exemples de questions, réponses et utilisateurs utilisés pour les tests de l'application.
