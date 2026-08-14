@@ -9,7 +9,7 @@ Membres du groupe
 Sujet du groupe Décrire brièvement le sujet du projet
 
 Validations individuelles [Validation Jeremie Nsenda](https://github.com/oumou004/ProjetDEV-II-S2/wiki/Validation-de-Jeremie-Nsenda)  
-Validations individuelles [Validation Oumou Fofana]()
+Validations individuelles [Validation Oumou Fofana](https://github.com/oumou004/ProjetDEV-II-S2/wiki/Validation-de-Oumou-Fofana)
 
 Projet
 1. Rédiger un cahier des charges fonctionnel
