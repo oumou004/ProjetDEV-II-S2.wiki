@@ -11,9 +11,15 @@ Sujet du groupe Décrire brièvement le sujet du projet
 Validations individuelles [Validation Jeremie Nsenda](https://github.com/oumou004/ProjetDEV-II-S2/wiki/Validation-de-Jeremie-Nsenda)  
 Validations individuelles [Validation Oumou Fofana](https://github.com/oumou004/ProjetDEV-II-S2/wiki/Validation-de-Oumou-Fofana)
 
+
+### Usage de l'ia dans le projet
+
+L’IA a été utilisée pour améliorer la classe `DatabaseManager` afin de rendre la gestion de la base de données plus robuste, claire et maintenable. Des exceptions métier ont été ajoutées pour gérer les erreurs SQLite de manière structurée. Un système de gestion des transactions avec `commit()` et `rollback()` a également été mis en place afin d’éviter les états incohérents en cas d’erreur. Les opérations SQLite ont été encapsulées dans des méthodes dédiées afin de centraliser la gestion des erreurs. Enfin, l’IA a également contribué à la rédaction de commentaires et de docstrings afin de faciliter la compréhension et la maintenance du code.
+
+
 Projet
-1. Rédiger un cahier des charges fonctionnel
-1.1 Cahier des Charges
+1. Rédiger un cahier des charges fonctionnel  
+1.1 Cahier des Charges  
 Exprime un besoin client de manière claire et précise.
 
 [Lien vers le cahier des charges](https://github.com/oumou004/ProjetDEV-II-S2/wiki/Cahier-des-charges)
