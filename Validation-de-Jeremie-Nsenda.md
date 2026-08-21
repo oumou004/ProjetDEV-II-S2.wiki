@@ -22,18 +22,18 @@ https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb974
 ## 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → Ajouter le lien GitHub correspondant.
-https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/session.py#L87
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/session.py#L87  
 
 ## 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 → Ajouter le lien GitHub correspondant.
-https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/quiz.py#L63
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/quiz.py#L63  
 
 ## 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
 → Ajouter le lien GitHub correspondant.
-https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/database_manager.py#L69
-https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/views/quiz.py#L349
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/database_manager.py#L69  
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/views/quiz.py#L349  
 
 ## 7. Séance 2 — Avancé
 ### Utilisation d’au moins trois fonctionnalités parmi :
@@ -42,9 +42,9 @@ https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb974
 * filtres et maps  
 * fonctions lambda 
 * générateurs (hors property) décorateurs  
-→ Ajouter trois liens GitHub correspondant.
-https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/quiz.py#L63
-https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/views/menu.py#L51
+→ Ajouter trois liens GitHub correspondant.  
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/quiz.py#L63  
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/views/menu.py#L51  
 
 Valider le code produit
 ## 8. Séance 3 — Spécifications et tests unitaires
@@ -77,7 +77,6 @@ autres éléments pertinents
 ### Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
-> https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/database_manager.py#L39
 * Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
@@ -86,4 +85,12 @@ autres éléments pertinents
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système
+
+
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/views/quiz.py#L349    
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/session.py#L41      
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/screens/login.py#L87    
+https://github.com/oumou004/ProjetDEV-II-S2/issues/2
+https://github.com/oumou004/ProjetDEV-II-S2/issues/1
+
 ...
