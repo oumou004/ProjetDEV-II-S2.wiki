@@ -4,7 +4,7 @@ Rédiger un cahier des charges fonctionnel
 ## 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
 Les avez-vous relues, complétées et corrigées ?
-(Contenu et qualité suffisants.)
+Dans le cadre du projet, je me suis principalement occupé des parties 1, 3, 4, 7 et 8 du cahier des charges.
 
 Concevoir et modéliser une solution sur base d’un cahier des charges
 ## 2. Séance 1 — Diagramme UML
@@ -15,28 +15,37 @@ Concevoir et modéliser une solution sur base d’un cahier des charges
 ## 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
 → Ajouter le lien GitHub correspondant.
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/subject.py#L3  
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/session.py#L10  
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/session.py#L60
 
 ## 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → Ajouter le lien GitHub correspondant.
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/session.py#L87
 
 ## 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 → Ajouter le lien GitHub correspondant.
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/quiz.py#L63
 
 ## 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
 → Ajouter le lien GitHub correspondant.
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/database_manager.py#L69
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/views/quiz.py#L349
 
 ## 7. Séance 2 — Avancé
 ### Utilisation d’au moins trois fonctionnalités parmi :
 
-expressions régulières
-filtres et maps
-fonctions lambda
-générateurs (hors property)
-décorateurs
+* expressions régulières  
+* filtres et maps  
+* fonctions lambda 
+* générateurs (hors property) décorateurs  
 → Ajouter trois liens GitHub correspondant.
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/quiz.py#L63
+https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/views/menu.py#L51
+
 Valider le code produit
 ## 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
@@ -59,21 +68,22 @@ autres éléments pertinents
 ## Bonus
 ### Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
-Quantité de travail exceptionnelle
-Qualité du travail remarquable
-Concepts avancés bien utilisés
-Réalisation particulièrement intéressante → ajouter lien GitHub
-Explications claires et structurées
-Description sous forme de User Story
+* Quantité de travail exceptionnelle
+* Qualité du travail remarquable
+* Concepts avancés bien utilisés
+* Réalisation particulièrement intéressante → ajouter lien GitHub
+* Explications claires et structurées
+* Description sous forme de User Story
 ### Exemples supplémentaires possibles :
-Application communiquant via des sockets
-Application exploitant une base de données
-Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
-Programmation concurrente
-Packaging complet d’une application (exécutable autonome)
-Mise en place d’un système de logs adéquat
-Workflow collaboratif Git (branches parallèles)
-Automatisation d’étapes DevOps (CI/CD)
-Pipeline avec GitHub Actions
-Script automatisant des tâches système
+* Application communiquant via des sockets
+* Application exploitant une base de données
+> https://github.com/oumou004/ProjetDEV-II-S2/blob/148bf4fcb252b3f570c50fa958cb9740c4c172e7/classes/database_manager.py#L39
+* Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
+* Programmation concurrente
+* Packaging complet d’une application (exécutable autonome)
+* Mise en place d’un système de logs adéquat
+* Workflow collaboratif Git (branches parallèles)
+* Automatisation d’étapes DevOps (CI/CD)
+* Pipeline avec GitHub Actions
+* Script automatisant des tâches système
 ...
