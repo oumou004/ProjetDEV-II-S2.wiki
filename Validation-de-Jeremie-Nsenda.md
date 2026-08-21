@@ -3,7 +3,7 @@
 Rédiger un cahier des charges fonctionnel
 ## 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
-Les avez-vous relues, complétées et corrigées ?
+Les avez-vous relues, complétées et corrigées ?   
 Dans le cadre du projet, je me suis principalement occupé des parties 1, 3, 4, 7 et 8 du cahier des charges.
 
 Concevoir et modéliser une solution sur base d’un cahier des charges
