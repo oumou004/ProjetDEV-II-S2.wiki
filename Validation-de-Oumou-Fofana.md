@@ -6,7 +6,7 @@ Quelles parties du cahier des charges avez-vous rédigées ?
 
 J'ai principalement rédigé les parties 2,5,6,9 et 10 du cahier des charges
 
-Concevoir et modéliser une solution sur base d’un cahier des charges
+
 ## 2. Séance 1 — Diagramme UML
 À quelles parties du diagramme de classes avez-vous collaboré ?
 
@@ -79,6 +79,7 @@ Expliquer votre usage de Git :
 * format de noms de commits: j'ai utilisé un format clair et cohérent pour les messages de commit afin de faciliter la lecture et la compréhension des modification. pour les commits je commence par un verbe (exemple : Ajouter, Modifier, Corriger, Supprimer), suivi d’une courte description qui explique le changement apporté.
 
 * nombre de commits: 48
+
 utilisation de branches
 autres éléments pertinents
 ## Bonus
