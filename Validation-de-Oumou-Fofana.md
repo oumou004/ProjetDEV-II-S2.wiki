@@ -14,7 +14,10 @@ Concevoir et modéliser une solution sur base d’un cahier des charges
 Écrire une application Python, en suivant les bonnes pratiques de programmation
 ## 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
-→ Ajouter le lien GitHub correspondant.
+→  lien GitHub correspondant.
+
+(https://github.com/oumou004/ProjetDEV-II-S2/blob/main/app.py)
+[ligne 99](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/screens/menu.py)
 
 ## 4. Séance 2 — @property
 @property : utilisation des getters et setters.
