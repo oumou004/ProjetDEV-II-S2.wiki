@@ -71,8 +71,10 @@ POST : Une nouvelle question est enregistrée dans la base de données. La méth
 ## 9. Séance 3 — Participation
 Expliquer votre apport danParticipations le projet :
 
-en pratique
-dans l’organisation
+J'ai développé la gestion des questions, des statuts de maîtrise et des utilisateurs .
+J'ai construit le point d'entrée de l'interface console (app.py) ainsi que les écrans de connexion et de menu de cette interface.
+J'ai également écrit les tests unitaires sur les questions et sur le quiz,en vérifiant notamment que la création d'un quiz ne plante pas quand un sujet a peu de questions, et que le score n'est comptabilisé qu'une seule fois par question.
+
 ## 10. Séance 3 — Git
 Expliquer votre usage de Git :
 
