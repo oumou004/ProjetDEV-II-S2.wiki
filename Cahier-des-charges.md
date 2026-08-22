@@ -109,21 +109,18 @@ Langage de programmation : Python 3.13 (compatible Python ≥ 3.10).
 Architecture : Programmation orientée objet (POO) avec une séparation entre les classes métier, l'accès aux données et les interfaces utilisateur.
 ### Interfaces utilisateur :
 - une interface en mode terminal développée avec Textual ;
-- une interface graphique développée soit avec PySide6, soit avec Tkinter (le choix définitif sera effectué ultérieurement).
+- une interface graphique développée avec Tkinter,
 Base de données : SQLite.
 ### Bibliothèques principales :
 - sqlite3
 - textual
-- PySide6 ou tkinter
+- tkinter
 - bcrypt
-- random
-- datetime
 - pathlib
 - unittest
 ### Outils de développement :
 - PyCharm
 - Git/GitHub
-- SQLiteStudio
 ### Contraintes de performance :
 - Les deux interfaces devront utiliser la même logique métier et la même base de données.
 - Les opérations courantes (connexion, chargement d'un quiz, affichage des résultats) devront être exécutées en moins d'une seconde sur un ordinateur standard.
@@ -197,7 +194,7 @@ Le projet sera considéré comme terminé et conforme si les critères suivants 
 ## 9. Ressources et responsabilités
 ### Répartition des responsabilités
 
-A faire
+A déterminer
 
 Le développeur est responsable de :
 
