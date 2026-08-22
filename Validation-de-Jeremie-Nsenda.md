@@ -51,6 +51,9 @@ Valider le code produit
 Deux spécifications bien rédigées.
 Deux tests unitaires pertinents.
 → Ajouter le lien GitHub correspondant.
+https://github.com/oumou004/ProjetDEV-II-S2/blob/4e5eab3f466c6570179ef0ed9f2a3f21d85bc001/classes/test/test_answer.py#L1   
+https://github.com/oumou004/ProjetDEV-II-S2/blob/4e5eab3f466c6570179ef0ed9f2a3f21d85bc001/classes/test/test_subject.py#L1   
+https://github.com/oumou004/ProjetDEV-II-S2/blob/4e5eab3f466c6570179ef0ed9f2a3f21d85bc001/README.md?plain=1#L1   
 
 Comprendre et participer à l’organisation d’un projet informatique
 ## 9. Séance 3 — Participation
