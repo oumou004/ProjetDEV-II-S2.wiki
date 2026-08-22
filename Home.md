@@ -27,8 +27,13 @@ Exprime un besoin client de manière claire et précise.
 Fournir le texte de la conversation réalisée avec le chatbot ! Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation. → [Échange avec le bot](https://chatgpt.com/share/6a3bff3b-bf44-83eb-bf9b-4f2e39baa91a)
 
 2. Concevoir et modéliser une solution sur base d’un cahier des charges
+
 2.1 Diagrammes de classes
+
 (++) Les diagrammes UML sont corrects et répondent au besoin.
+![UML](
+<img width="1535" height="1024" alt="UML 01_37_55" src="https://github.com/user-attachments/assets/ff1ad6e2-2cf0-4d09-adf8-c3b0fc3523d4" />
+)
 
 2.2 EPIC / User stories
 (+) L’application est découpée en EPIC et User Stories.
