@@ -31,9 +31,9 @@ Fournir le texte de la conversation réalisée avec le chatbot ! Intégrer la co
 2.1 Diagrammes de classes
 
 (++) Les diagrammes UML sont corrects et répondent au besoin.
-![UML](
-<img width="1535" height="1024" alt="UML 01_37_55" src="https://github.com/user-attachments/assets/ff1ad6e2-2cf0-4d09-adf8-c3b0fc3523d4" />
-)
+![UML]
+<img width="1535" height="1024" alt="UML 01_37_55" src="https://github.com/user-attachments/assets/b41e6624-0b05-4387-9295-503ee08ad184" />
+
 
 2.2 EPIC / User stories
 (+) L’application est découpée en EPIC et User Stories.
