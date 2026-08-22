@@ -1,17 +1,18 @@
 # Validation de Oumou Fofana
 
-Rédiger un cahier des charges fonctionnel
+
 ## 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
-Les avez-vous relues, complétées et corrigées ?
-(Contenu et qualité suffisants.)
+
+J'ai principalement rédigé les parties 2,5,6,9 et 10 du cahier des charges
 
 Concevoir et modéliser une solution sur base d’un cahier des charges
 ## 2. Séance 1 — Diagramme UML
 À quelles parties du diagramme de classes avez-vous collaboré ?
-(Contenu et qualité suffisants.)
 
-Écrire une application Python, en suivant les bonnes pratiques de programmation
+Pour le diagramme de classes, la conception initiale a été faite ensemble : nous avons déterminé collectivement les classes principales du projet, leurs attributs, ainsi que les relations et associations entre elles en nous basant sur la logique métier définie dans le cahier des charges.
+le diagramme final, celui qui reflète exactement le code du projet, c'est moi qui l'ai principalement réalisé, en le mettant à jour par rapport à cette version initiale.
+
 ## 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
 →  lien GitHub correspondant.
@@ -68,15 +69,16 @@ POST : Une nouvelle question est enregistrée dans la base de données. La méth
 
 [2 tests unitaires](https://github.com/oumou004/ProjetDEV-II-S2/commit/9d1133279fe7cdbbe4a4e7e0443f7381eb7f441e)
 ## 9. Séance 3 — Participation
-Expliquer votre apport dans le projet :
+Expliquer votre apport danParticipations le projet :
 
 en pratique
 dans l’organisation
 ## 10. Séance 3 — Git
 Expliquer votre usage de Git :
 
-format de noms de commits
-nombre de commits
+* format de noms de commits: j'ai utilisé un format clair et cohérent pour les messages de commit afin de faciliter la lecture et la compréhension des modification. pour les commits je commence par un verbe (exemple : Ajouter, Modifier, Corriger, Supprimer), suivi d’une courte description qui explique le changement apporté.
+
+* nombre de commits: 48
 utilisation de branches
 autres éléments pertinents
 ## Bonus
