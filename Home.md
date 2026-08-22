@@ -40,6 +40,8 @@ Fournir le texte de la conversation réalisée avec le chatbot ! Intégrer la co
 (+) L’application est découpée en EPIC et User Stories.
 [lien vers les US] https://github.com/oumou004/ProjetDEV-II-S2/wiki/User-Stories
 
+[lien vers les us](https://github.com/oumou004/ProjetDEV-II-S2/wiki/User-Stories)
+
 2.3 Application obtenue
 (+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).
 
