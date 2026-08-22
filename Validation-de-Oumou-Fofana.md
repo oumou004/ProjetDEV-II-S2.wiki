@@ -17,19 +17,27 @@ Principes orienté-objet : définir, instancier et utiliser.
 →  lien GitHub correspondant.
 
 (https://github.com/oumou004/ProjetDEV-II-S2/blob/main/app.py)
+
 [ligne 99](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/screens/menu.py)
 
 ## 4. Séance 2 — @property
 @property : utilisation des getters et setters.
-→ Ajouter le lien GitHub correspondant.
+→ lien GitHub correspondant.
+
+[de 193 à 211](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/classes/quiz.py)
+
 
 ## 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-→ Ajouter le lien GitHub correspondant.
+→ lien GitHub correspondant.
+
+https://github.com/oumou004/ProjetDEV-II-S2/blob/main/classes/quiz.py
 
 ## 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-→ Ajouter le lien GitHub correspondant.
+→ lien GitHub correspondant.
+
+[ligne 4,9,48,58,73,88....](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/classes/user.py)
 
 ## 7. Séance 2 — Avancé
 ### Utilisation d’au moins trois fonctionnalités parmi :
