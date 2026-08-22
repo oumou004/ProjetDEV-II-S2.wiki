@@ -39,11 +39,23 @@ décorateurs
 → Ajouter trois liens GitHub correspondant.
 Valider le code produit
 ## 8. Séance 3 — Spécifications et tests unitaires
-Deux spécifications bien rédigées.
-Deux tests unitaires pertinents.
-→ Ajouter le lien GitHub correspondant.
+**Deux spécifications bien rédigées.**
 
-Comprendre et participer à l’organisation d’un projet informatique
+* test 1 Quiz.user_answer
+
+PRE : Le quiz possède une question courante avec plusieurs réponses, dont une réponse correcte. Le score initial est de 0.
+
+POST : Lorsque l'utilisateur fournit l'identifiant de la bonne réponse, la méthode retourne True et le score est augmenté de 1.
+
+* test 2 Question.add_question
+
+PRE : La base de données est accessible et le sujet ainsi que le statut utilisés existent. Le texte de la question est fourni.
+
+POST : Une nouvelle question est enregistrée dans la base de données. La méthode retourne son identifiant et la question peut être retrouvée à partir de celui-ci.
+
+## Deux tests unitaires pertinents.
+
+[2 tests unitaires](https://github.com/oumou004/ProjetDEV-II-S2/commit/9d1133279fe7cdbbe4a4e7e0443f7381eb7f441e)
 ## 9. Séance 3 — Participation
 Expliquer votre apport dans le projet :
 
