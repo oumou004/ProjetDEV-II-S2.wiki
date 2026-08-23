@@ -80,7 +80,7 @@ Expliquer votre usage de Git :
 
 * format de noms de commits: j'ai utilisé un format clair et cohérent pour les messages de commit afin de faciliter la lecture et la compréhension des modification. pour les commits je commence par un verbe (exemple : Ajouter, Modifier, Corriger, Supprimer), suivi d’une courte description qui explique le changement apporté.
 
-* nombre de commits: 48
+* nombre de commits: 47
 
 utilisation de branches
 autres éléments pertinents
