@@ -10,6 +10,7 @@ Concevoir et modéliser une solution sur base d’un cahier des charges
 ## 2. Séance 1 — Diagramme UML
 À quelles parties du diagramme de classes avez-vous collaboré ?
 (Contenu et qualité suffisants.)
+Pour le diagramme de classes, la conception initiale a été faite ensemble : nous avons déterminé collectivement les classes principales du projet, leurs attributs, ainsi que les relations et associations entre elles en nous basant sur la logique métier définie dans le cahier des charges. le diagramme final, celui qui reflète exactement le code du projet, et oumou a fait le reste.
 
 Écrire une application Python, en suivant les bonnes pratiques de programmation
 ## 3. Séance 1 — Base OO
