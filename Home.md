@@ -32,8 +32,9 @@ Fournir le texte de la conversation réalisée avec le chatbot ! Intégrer la co
 
 (++) Les diagrammes UML sont corrects et répondent au besoin.
 
-<img width="1535" height="1024" alt="UML 01_37_55" src="https://github.com/user-attachments/assets/b41e6624-0b05-4387-9295-503ee08ad184" />
+<img width="1535" height="1024" alt="UML 01_37_55" src="https://github.com/user-attachments/assets/b41e6624-0b05-4387-9295-503ee08ad184" />   
 
+<img width="3616" height="2092" alt="Database_v4" src="https://github.com/user-attachments/assets/5974cf40-fb12-4ee7-948b-797eed4eb308" />   
 
 2.2 EPIC / User stories
 
