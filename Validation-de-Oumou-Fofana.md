@@ -46,7 +46,10 @@ Définir votre propre exception, l’utiliser à bon escient, la lancer et l’a
 expressions régulières
 filtres et maps
 fonctions lambda
-générateurs (hors property)
+
+* générateurs (hors property) [ligne 62,86 à 90](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/screens/menu.py)
+ [74 à 100](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/screens/login.py)
+
 décorateurs
 → Ajouter trois liens GitHub correspondant.
 Valider le code produit
@@ -92,7 +95,7 @@ Qualité du travail remarquable
 Concepts avancés bien utilisés
 Réalisation particulièrement intéressante → ajouter lien GitHub
 Explications claires et structurées
-Description sous forme de User Story
+* Description sous forme de User Story: https://github.com/oumou004/ProjetDEV-II-S2/wiki/User-Stories
 ### Exemples supplémentaires possibles :
 Application communiquant via des sockets
 Application exploitant une base de données
