@@ -48,7 +48,8 @@ filtres et maps
 fonctions lambda
 
 * générateurs (hors property) [ligne 62,86 à 90](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/screens/menu.py)
- [74 à 100](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/screens/login.py)
+
+ [ligne 74 à 100](https://github.com/oumou004/ProjetDEV-II-S2/blob/main/screens/login.py)
 
 décorateurs
 → Ajouter trois liens GitHub correspondant.
